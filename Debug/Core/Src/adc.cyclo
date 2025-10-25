@@ -1,0 +1,5 @@
+../Core/Src/adc.c:29:6:startAdc	2
+../Core/Src/adc.c:36:6:stopAdc	2
+../Core/Src/adc.c:43:6:FilterAdc	1
+../Core/Src/adc.c:46:10:Map	1
+../Core/Src/adc.c:58:6:HAL_ADC_ConvCpltCallback	3

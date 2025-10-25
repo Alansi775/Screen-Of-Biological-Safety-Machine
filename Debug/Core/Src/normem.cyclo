@@ -1,0 +1,5 @@
+../Core/Src/normem.c:34:28:flashMemoryRW	2
+../Core/Src/normem.c:48:13:writeDataScrnNORFlash	2
+../Core/Src/normem.c:56:13:readDataScrnNORFlash	2
+../Core/Src/normem.c:65:6:write_data_to_scrn	1
+../Core/Src/normem.c:69:6:ReadDataFromScrn	6

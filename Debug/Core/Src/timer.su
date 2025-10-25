@@ -1,0 +1,7 @@
+../Core/Src/timer.c:52:6:startTimers	8	static
+../Core/Src/timer.c:65:6:stopTimers	4	static
+../Core/Src/timer.c:69:6:startPWM	8	static
+../Core/Src/timer.c:77:6:stopPWM	4	static
+../Core/Src/timer.c:81:6:set_duty_cycle	16	static
+../Core/Src/timer.c:85:6:ScreenSaverReset	8	static
+../Core/Src/timer.c:97:6:HAL_TIM_PeriodElapsedCallback	16	static
